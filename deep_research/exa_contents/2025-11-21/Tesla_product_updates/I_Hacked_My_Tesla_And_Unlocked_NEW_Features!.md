@@ -1,0 +1,14 @@
+# I Hacked My Tesla And Unlocked NEW Features!
+
+**URL**: https://www.youtube.com/watch?v=20Yp_Vc3Mrk
+
+**Author**: Robert Rosenfeld
+
+**Published**: 2025-11-20T00:00:00.000Z
+
+![Image](https://i.ytimg.com/vi/20Yp_Vc3Mrk/hqdefault.jpg)
+
+---
+
+Protect Your Tesla with Sentry Pro! - https://sentrypro.app.link/rob\n\nTesla’s massive holiday update is rolling out any day now and bringing with it a bunch f new features - Apple CarPlay, wireless screen mirroring, new gaming support, and more…but I got it early. Let me show how you I easily added CarPlay and Screen Mirroring to my Tesla and unlocked a bunch of new Apps and features with an easy DIY solution that unlocks tons of new features in your Tesla!\n\nAmazon Kit - https://amzn.to/48pzxFm\nCarPlay Adapter - https://amzn.to/3K7XUOB\nTesla Android - https://teslaandroid.com/\n\n3 Months of FREE FSD - https://www.tesla.com/referral/dennis...\n\nContact Me - rob@robistech.com\n\n➡️ DIY PFF / Ceramic Coating / BEST Cleaning Products For Your Tesla -- \nhttps://geni.us/dp-rosenfeld // SAVE 10% with code ROSENFELD\n\n🧩 Customize Your Tesla with Tesla Emblems! - https://geni.us/tesla-emblems-rr // Use \"ROSENFELD\" for 10% OFF!\n\n⚡️TPARTS - Your 1-Stop-Shop for AMAZING Tesla Accessories!⚡️\nSAVE 10% with code: ROBERT10 - https://geni.us/tparts\n\nBLACK FRIDAY DEAL! -25% OFF LASFIT AIR Portable Tire Inflator with Code: RRBLACK25\n-Model CR1 Pro: 🔗 https://woto.ink/BBRnUv/LasfitAirCR1pro\n-Model TK1: 🔗https://woto.ink/aA3Ybi/LasfitAir\n\n My Favorite Floor Mats \n➡️ 35% OFF DISCOUNT with Code \"ROBERT\" - https://3wliners.com/?ref=z2b1vd6t \n➡️ Amazon 15% OFF with code \"1515ROBERT\" - https://amzn.to/3R0xbDt\n\n➡️ BEST Tesla Accessories\nAdd Wireless Apple Android or Apple CarPlay to your Tesla NOW - T2C Carplay Box - Plug and Play solution from Carlinkit * 18% OFF WITH CODE ROB* - https://carlinkitcarplay.com/\n\nSCREEN PROTECTOR:\nAnti-Glare - https://geni.us/12KuM\nClear - https://geni.us/R9Mk\nTesla TrashCan - https://geni.us/5giy0V\nBaseus Car Vacum - https://geni.us/j0G9\nFANTIKK Tire inflator - https://geni.us/6HSRY \n\n🖥 My Gear 🖥\nApple Studio Display - https://geni.us/FRGB5i6\n14\" Macbook Pro - https://geni.us/ahshPZy\nBenQ ScreenBar- https://geni.us/ZSZnv\niLoud Speakers - https://geni.us/fXb6R\nKeychron Keyboard - https://geni.us/qgSqBW\nLogitech MX Master 3 -https://geni.us/8UhUZg\n\nMy Video Gear:\nCanon R6 - https://geni.us/dcAV\nCanon 24-105 - https://geni.us/CbnE\nAtamos Ninja V - https://geni.us/uWIfU2z\nShure SM7B Microphone - https://geni.us/kLT3z\nElgato Wave LP - https://geni.us/7YCGUN\nRodecaster Duo - https://geni.us/NsN4O\n \nX \u0026 Instagram - @robertrosenfeld
+| view_count: 5,313 views | short_view_count: 5.3K | num_likes: 210 likes | num_subscribers: 73.9 thousand | duration: 18 minutes 30 seconds
