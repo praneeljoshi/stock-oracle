@@ -1,0 +1,1 @@
+> Latest iPhone family: iPhone 17 line-up (17, 17 Pro / Pro Max, Air) introduced Sept-Oct 2025; first models to ship with Apple-designed N1 Wi-Fi chip that doubles average Wi-Fi throughput versus iPhone 16 series. <sup>[MacRumors](https://www.macrumors.com/2025/11/18/ookla-apple-n1-chip-iphone-17-wifi-study/)</sup>
