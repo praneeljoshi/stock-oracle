@@ -1,6 +1,10 @@
 """Functions for retrieving news data for stocks."""
 from newsapi import NewsApiClient
-from newspaper import Article
+try:
+    from newspaper import Article
+    NEWSPAPER_AVAILABLE = True
+except ImportError:
+    NEWSPAPER_AVAILABLE = False
 import time
 import logging
 from datetime import datetime, timedelta
@@ -44,37 +48,43 @@ def _process_articles(articles, query_name):
     for article in articles['articles'][:3]:
         try:
             url = article['url']
-            
-            # Use newspaper to extract full content
-            logger.debug(f"Extracting content from: {url}")
-            news_article = Article(url)
-            news_article.download()
-            news_article.parse()
-            
-            # Add full content and additional metadata to the article
-            article['full_content'] = news_article.text
-            
+
+            if NEWSPAPER_AVAILABLE:
+                # Use newspaper to extract full content
+                logger.debug(f"Extracting content from: {url}")
+                news_article = Article(url)
+                news_article.download()
+                news_article.parse()
+
+                # Add full content and additional metadata to the article
+                article['full_content'] = news_article.text
+
+                # Add extracted image if available and original image is missing
+                if not article.get('urlToImage') and news_article.top_image:
+                    article['urlToImage'] = news_article.top_image
+
+                # Get additional metadata if available
+                if not article.get('publishedAt') and news_article.publish_date:
+                    article['publishedAt'] = news_article.publish_date.isoformat()
+
+                # Sleep briefly to avoid hammering servers
+                time.sleep(0.5)
+            else:
+                # Use API content only when newspaper is not available
+                article['full_content'] = article.get('content', article.get('description', ''))
+
             # Keep the original content for fallback
             article['api_content'] = article.get('content', '')
-            
-            # Add extracted image if available and original image is missing
-            if not article.get('urlToImage') and news_article.top_image:
-                article['urlToImage'] = news_article.top_image
-            
-            # Get additional metadata if available
-            if not article.get('publishedAt') and news_article.publish_date:
-                article['publishedAt'] = news_article.publish_date.isoformat()
-            
+
             processed_articles.append(article)
-            
-            # Sleep briefly to avoid hammering servers
-            time.sleep(0.5)
-            
+
         except Exception as e:
             logger.warning(f"Error extracting content from {url}: {str(e)}")
             # Still include the article with original data
+            article['full_content'] = article.get('content', article.get('description', ''))
+            article['api_content'] = article.get('content', '')
             processed_articles.append(article)
-    
+
     logger.info(f"Retrieved {len(processed_articles)} articles for query '{query_name}'")
     return processed_articles
 
